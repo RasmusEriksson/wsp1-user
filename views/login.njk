@@ -1,0 +1,19 @@
+{% extends "layouts/layout.njk" %}
+
+{% block content %}
+{% include "components/header.njk" %}
+<main class="wrapper region">
+    <form class="form login"action="/login" method="get">
+        <div class="form control">
+            <label for="username">Användarnamn:</label>
+            <input id="username" name="username" type="text">
+        </div>
+        <div class="form control">
+            <label for="password">Lösenord:</label>
+            <input type="password" name="password" id="password">
+        </div>
+        <button type="submit">Logga in</button>
+    </form>
+</main>
+{% include "components/footer.njk" %}
+{% endblock %}
